@@ -86,3 +86,4 @@ The API key belongs only in the **backend** project's environment variables. `VI
 - Gemini requests allow up to 45 seconds for a response. Connection timeouts and model-response timeouts are reported separately in the backend log.
 - This project has no user authentication, per-user limit, persisted chat, or billing meter. Add those before building a larger public service.
 - The backend sends the current prompt and recent in-memory conversation history to Gemini. Do not send sensitive information.
+"# ai-chatbot" 
